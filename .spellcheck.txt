@@ -9,6 +9,7 @@ changelog
 config
 CSV
 dblock
+Dependabot
 Doubrovkine
 entrypoint
 ENV
@@ -58,6 +59,7 @@ rowcount
 RSpec
 RuboCop
 RubyGems
+SHAs
 SimpleCov
 simplecov
 ssl

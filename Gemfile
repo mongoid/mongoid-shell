@@ -39,7 +39,7 @@ group :development, :test do
   else
     gem 'danger-changelog'
   end
-  gem 'danger-pr-comment', '~> 0.3'
+  gem 'danger-pr-comment', '~> 0.4'
   gem 'ostruct'
   gem 'rake'
   gem 'rspec', '~> 3.0'
@@ -53,6 +53,6 @@ group :development, :test do
     gem 'rubocop-rspec', '~> 3.10', require: false
     gem 'rubocop-spellcheck', '~> 0.2', require: false
     gem 'rubocop-yaml', '~> 0.1.0', require: false
-    gem 'ruby-gem-release', '0.9.0', require: false
+    gem 'ruby-gem-release', '0.12.0', require: false
   end
 end
